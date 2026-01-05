@@ -54,7 +54,7 @@ public class ParasiteHiveMind extends SavedData {
     public static ParasiteHiveMind get(ServerLevel level) {
         return INSTANCES.computeIfAbsent(level, k ->
             level.getDataStorage().computeIfAbsent(
-                new Factory<>(ParasiteHiveMind::new, ParasiteHiveMind::load),
+                SavedData.Factory.of(ParasiteHiveMind::new, ParasiteHiveMind::load),
                 DATA_NAME
             )
         );
@@ -284,7 +284,7 @@ public class ParasiteHiveMind extends SavedData {
     // NBT Serialization
 
     @Override
-    public CompoundTag save(CompoundTag tag) {
+    public CompoundTag save(CompoundTag tag, net.minecraft.core.HolderLookup.Provider provider) {
         // Save player data
         ListTag playerList = new ListTag();
         for (PlayerBehaviorData data : playerData.values()) {
@@ -343,22 +343,5 @@ public class ParasiteHiveMind extends SavedData {
         hiveMind.lastUpdate = tag.getLong("LastUpdate");
 
         return hiveMind;
-    }
-
-    // Factory for SavedData
-    public static class Factory<T extends SavedData> implements SavedData.Factory<T> {
-        private final java.util.function.Supplier<T> constructor;
-        private final java.util.function.Function<CompoundTag, T> deserializer;
-
-        public Factory(java.util.function.Supplier<T> constructor,
-                      java.util.function.Function<CompoundTag, T> deserializer) {
-            this.constructor = constructor;
-            this.deserializer = deserializer;
-        }
-
-        @Override
-        public T load(CompoundTag tag) {
-            return deserializer.apply(tag);
-        }
     }
 }

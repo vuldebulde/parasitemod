@@ -44,7 +44,7 @@ public class WorldInfectionTracker extends SavedData {
     public static WorldInfectionTracker get(ServerLevel level) {
         return INSTANCES.computeIfAbsent(level, k ->
             level.getDataStorage().computeIfAbsent(
-                new Factory<>(WorldInfectionTracker::new, WorldInfectionTracker::load),
+                SavedData.Factory.of(WorldInfectionTracker::new, WorldInfectionTracker::load),
                 DATA_NAME
             )
         );
@@ -276,7 +276,7 @@ public class WorldInfectionTracker extends SavedData {
     // NBT Serialization
 
     @Override
-    public CompoundTag save(CompoundTag tag) {
+    public CompoundTag save(CompoundTag tag, net.minecraft.core.HolderLookup.Provider provider) {
         tag.putInt("InfectedMobs", totalInfectedMobs);
         tag.putInt("InfectedPlayers", totalInfectedPlayers);
         tag.putInt("InfectedBlocks", totalInfectedBlocks);
@@ -310,22 +310,5 @@ public class WorldInfectionTracker extends SavedData {
         tracker.lastPhaseChange = tag.getLong("LastPhaseChange");
 
         return tracker;
-    }
-
-    // Factory for SavedData
-    public static class Factory<T extends SavedData> implements SavedData.Factory<T> {
-        private final java.util.function.Supplier<T> constructor;
-        private final java.util.function.Function<CompoundTag, T> deserializer;
-
-        public Factory(java.util.function.Supplier<T> constructor,
-                      java.util.function.Function<CompoundTag, T> deserializer) {
-            this.constructor = constructor;
-            this.deserializer = deserializer;
-        }
-
-        @Override
-        public T load(CompoundTag tag) {
-            return deserializer.apply(tag);
-        }
     }
 }

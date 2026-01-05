@@ -25,5 +25,5 @@ public class ModBiomes {
     // Resource key for biome identification
     public static final ResourceKey<Biome> PARASITIC_WASTELAND_KEY =
         ResourceKey.create(Registries.BIOME,
-            new ResourceLocation(ParasiteMod.MOD_ID, "parasitic_wasteland"));
+            ResourceLocation.fromNamespaceAndPath(ParasiteMod.MOD_ID, "parasitic_wasteland"));
 }

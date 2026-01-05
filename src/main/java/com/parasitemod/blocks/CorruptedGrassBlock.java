@@ -97,7 +97,7 @@ public class CorruptedGrassBlock extends Block {
 
         // Check if it's a plant
         if (plantState.getBlock() instanceof net.minecraft.world.level.block.BushBlock ||
-            plantState.is(Blocks.GRASS) ||
+            plantState.is(Blocks.SHORT_GRASS) ||
             plantState.is(Blocks.TALL_GRASS) ||
             plantState.is(Blocks.FERN)) {
 

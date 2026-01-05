@@ -94,7 +94,7 @@ public class AtmosphericEventHandler {
         }
 
         ItemStack food = event.getItem();
-        FoodProperties foodProps = food.getFoodProperties(player);
+        FoodProperties foodProps = food.getItem().getFoodProperties(food, player);
 
         if (foodProps == null) {
             return;

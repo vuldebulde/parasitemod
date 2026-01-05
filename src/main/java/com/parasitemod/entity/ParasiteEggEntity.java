@@ -60,7 +60,6 @@ public class ParasiteEggEntity extends LivingEntity {
         super(entityType, level);
         this.noPhysics = false; // Egg has collision
         this.setNoGravity(false); // Falls like normal
-        this.xpReward = 10;
     }
 
     public static AttributeSupplier.Builder createAttributes() {
@@ -451,7 +450,7 @@ public class ParasiteEggEntity extends LivingEntity {
     }
 
     @Override
-    public boolean canBreatheUnderwater() {
-        return true; // Doesn't breathe
+    public net.minecraft.world.entity.HumanoidArm getMainArm() {
+        return net.minecraft.world.entity.HumanoidArm.RIGHT; // Not relevant for eggs
     }
 }

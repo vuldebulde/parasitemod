@@ -409,11 +409,6 @@ public class BurrowerEntity extends Monster {
     }
 
     @Override
-    public boolean canBreatheUnderwater() {
-        return true; // Can "breathe" while underground
-    }
-
-    @Override
     public boolean isPushedByFluid() {
         return false; // Water doesn't push burrower
     }

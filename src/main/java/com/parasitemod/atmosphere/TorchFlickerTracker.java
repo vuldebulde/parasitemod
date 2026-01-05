@@ -39,7 +39,7 @@ public class TorchFlickerTracker extends SavedData {
     public static TorchFlickerTracker get(ServerLevel level) {
         return INSTANCES.computeIfAbsent(level, k ->
             level.getDataStorage().computeIfAbsent(
-                new Factory<>(TorchFlickerTracker::new, TorchFlickerTracker::load),
+                SavedData.Factory.of(TorchFlickerTracker::new, TorchFlickerTracker::load),
                 DATA_NAME
             )
         );
@@ -137,7 +137,7 @@ public class TorchFlickerTracker extends SavedData {
     // NBT Serialization
 
     @Override
-    public CompoundTag save(CompoundTag tag) {
+    public CompoundTag save(CompoundTag tag, net.minecraft.core.HolderLookup.Provider provider) {
         ListTag torchList = new ListTag();
 
         for (Map.Entry<BlockPos, TorchState> entry : flickeringTorches.entrySet()) {
@@ -183,22 +183,6 @@ public class TorchFlickerTracker extends SavedData {
         return tracker;
     }
 
-    // Factory for SavedData
-    public static class Factory<T extends SavedData> implements SavedData.Factory<T> {
-        private final java.util.function.Supplier<T> constructor;
-        private final java.util.function.Function<CompoundTag, T> deserializer;
-
-        public Factory(java.util.function.Supplier<T> constructor,
-                      java.util.function.Function<CompoundTag, T> deserializer) {
-            this.constructor = constructor;
-            this.deserializer = deserializer;
-        }
-
-        @Override
-        public T load(CompoundTag tag) {
-            return deserializer.apply(tag);
-        }
-    }
 
     /**
      * Internal class to track torch state

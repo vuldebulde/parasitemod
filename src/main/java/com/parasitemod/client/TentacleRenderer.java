@@ -153,37 +153,33 @@ public class TentacleRenderer {
 
         // Draw quad (4 vertices)
         // Front face
-        vertexConsumer.vertex(matrix, -startWidth, startY, curl)
-            .color(r, g, b, a)
-            .uv(0, 0)
-            .overlayCoords(0, 10)
-            .uv2(packedLight)
-            .normal(0, 1, 0)
-            .endVertex();
+        vertexConsumer.addVertex(matrix, -startWidth, startY, curl)
+            .setColor(r, g, b, a)
+            .setUv(0, 0)
+            .setOverlay(0, 10)
+            .setLight(packedLight)
+            .setNormal(0, 1, 0);
 
-        vertexConsumer.vertex(matrix, startWidth, startY, curl)
-            .color(r, g, b, a)
-            .uv(1, 0)
-            .overlayCoords(0, 10)
-            .uv2(packedLight)
-            .normal(0, 1, 0)
-            .endVertex();
+        vertexConsumer.addVertex(matrix, startWidth, startY, curl)
+            .setColor(r, g, b, a)
+            .setUv(1, 0)
+            .setOverlay(0, 10)
+            .setLight(packedLight)
+            .setNormal(0, 1, 0);
 
-        vertexConsumer.vertex(matrix, endWidth, endY, curl)
-            .color(r, g, b, a)
-            .uv(1, 1)
-            .overlayCoords(0, 10)
-            .uv2(packedLight)
-            .normal(0, 1, 0)
-            .endVertex();
+        vertexConsumer.addVertex(matrix, endWidth, endY, curl)
+            .setColor(r, g, b, a)
+            .setUv(1, 1)
+            .setOverlay(0, 10)
+            .setLight(packedLight)
+            .setNormal(0, 1, 0);
 
-        vertexConsumer.vertex(matrix, -endWidth, endY, curl)
-            .color(r, g, b, a)
-            .uv(0, 1)
-            .overlayCoords(0, 10)
-            .uv2(packedLight)
-            .normal(0, 1, 0)
-            .endVertex();
+        vertexConsumer.addVertex(matrix, -endWidth, endY, curl)
+            .setColor(r, g, b, a)
+            .setUv(0, 1)
+            .setOverlay(0, 10)
+            .setLight(packedLight)
+            .setNormal(0, 1, 0);
     }
 
     /**
@@ -193,7 +189,7 @@ public class TentacleRenderer {
     private static net.minecraft.resources.ResourceLocation getTentacleTexture(MutationTier tier) {
         // For now, use a vanilla texture
         // TODO: Create custom tentacle textures
-        return new net.minecraft.resources.ResourceLocation("minecraft", "textures/entity/squid.png");
+        return net.minecraft.resources.ResourceLocation.fromNamespaceAndPath("minecraft", "textures/entity/squid.png");
     }
 
     /**
