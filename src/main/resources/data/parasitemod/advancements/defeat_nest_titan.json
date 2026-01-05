@@ -1,0 +1,30 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:diamond"
+    },
+    "title": {
+      "translate": "advancements.parasitemod.defeat_nest_titan.title"
+    },
+    "description": {
+      "translate": "advancements.parasitemod.defeat_nest_titan.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "parent": "parasitemod:root",
+  "criteria": {
+    "killed_nest_titan": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "parasitemod:nest_titan"
+        }
+      }
+    }
+  },
+  "rewards": {
+    "experience": 500
+  }
+}

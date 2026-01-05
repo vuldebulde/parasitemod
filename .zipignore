@@ -1,0 +1,23 @@
+# Files to exclude from zip package
+.gradle/
+build/
+.idea/
+*.class
+*.log
+*.iml
+*.ipr
+*.iws
+.DS_Store
+run/
+logs/
+*.jar
+!gradle/wrapper/gradle-wrapper.jar
+.vscode/
+bin/
+out/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/

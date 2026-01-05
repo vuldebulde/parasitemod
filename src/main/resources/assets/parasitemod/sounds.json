@@ -1,0 +1,299 @@
+{
+  "whisper_1": {
+    "subtitle": "subtitles.parasitemod.whisper",
+    "sounds": [
+      {
+        "name": "parasitemod:ambient/whisper_1",
+        "volume": 0.3,
+        "pitch": 0.8,
+        "stream": false
+      }
+    ]
+  },
+  "whisper_2": {
+    "subtitle": "subtitles.parasitemod.whisper",
+    "sounds": [
+      {
+        "name": "parasitemod:ambient/whisper_2",
+        "volume": 0.3,
+        "pitch": 0.9,
+        "stream": false
+      }
+    ]
+  },
+  "whisper_3": {
+    "subtitle": "subtitles.parasitemod.whisper",
+    "sounds": [
+      {
+        "name": "parasitemod:ambient/whisper_3",
+        "volume": 0.25,
+        "pitch": 0.7,
+        "stream": false
+      }
+    ]
+  },
+  "whisper_4": {
+    "subtitle": "subtitles.parasitemod.whisper",
+    "sounds": [
+      {
+        "name": "parasitemod:ambient/whisper_4",
+        "volume": 0.35,
+        "pitch": 1.0,
+        "stream": false
+      }
+    ]
+  },
+  "whisper_5": {
+    "subtitle": "subtitles.parasitemod.whisper",
+    "sounds": [
+      {
+        "name": "parasitemod:ambient/whisper_5",
+        "volume": 0.3,
+        "pitch": 0.85,
+        "stream": false
+      }
+    ]
+  },
+  "breathing_slow": {
+    "subtitle": "subtitles.parasitemod.breathing",
+    "sounds": [
+      {
+        "name": "parasitemod:ambient/breathing_slow",
+        "volume": 0.4,
+        "pitch": 0.8,
+        "stream": false
+      }
+    ]
+  },
+  "breathing_heavy": {
+    "subtitle": "subtitles.parasitemod.breathing",
+    "sounds": [
+      {
+        "name": "parasitemod:ambient/breathing_heavy",
+        "volume": 0.45,
+        "pitch": 0.9,
+        "stream": false
+      }
+    ]
+  },
+  "ambient_drone": {
+    "subtitle": "subtitles.parasitemod.ambient_horror",
+    "sounds": [
+      {
+        "name": "parasitemod:ambient/drone",
+        "volume": 0.2,
+        "pitch": 0.7,
+        "stream": true
+      }
+    ]
+  },
+  "ambient_static": {
+    "subtitle": "subtitles.parasitemod.ambient_horror",
+    "sounds": [
+      {
+        "name": "parasitemod:ambient/static",
+        "volume": 0.15,
+        "pitch": 1.0,
+        "stream": false
+      }
+    ]
+  },
+  "ambient_echo": {
+    "subtitle": "subtitles.parasitemod.ambient_horror",
+    "sounds": [
+      {
+        "name": "parasitemod:ambient/echo",
+        "volume": 0.25,
+        "pitch": 0.6,
+        "stream": false
+      }
+    ]
+  },
+  "rain_distorted": {
+    "subtitle": "subtitles.parasitemod.distorted_ambient",
+    "sounds": [
+      {
+        "name": "parasitemod:ambient/rain_distorted",
+        "volume": 0.5,
+        "pitch": 0.5,
+        "stream": true
+      }
+    ]
+  },
+  "wind_distorted": {
+    "subtitle": "subtitles.parasitemod.distorted_ambient",
+    "sounds": [
+      {
+        "name": "parasitemod:ambient/wind_distorted",
+        "volume": 0.4,
+        "pitch": 0.6,
+        "stream": true
+      }
+    ]
+  },
+  "infection_heartbeat": {
+    "subtitle": "subtitles.parasitemod.heartbeat",
+    "sounds": [
+      {
+        "name": "parasitemod:infection/heartbeat",
+        "volume": 0.6,
+        "pitch": 0.9,
+        "stream": false
+      }
+    ]
+  },
+  "infection_pulse": {
+    "subtitle": "subtitles.parasitemod.pulse",
+    "sounds": [
+      {
+        "name": "parasitemod:infection/pulse",
+        "volume": 0.5,
+        "pitch": 1.0,
+        "stream": false
+      }
+    ]
+  },
+  "mutation_squelch": {
+    "subtitle": "subtitles.parasitemod.mutation",
+    "sounds": [
+      {
+        "name": "parasitemod:infection/squelch",
+        "volume": 0.7,
+        "pitch": 0.8,
+        "stream": false
+      }
+    ]
+  },
+  "hive_mind_call": {
+    "subtitle": "subtitles.parasitemod.hive_mind",
+    "sounds": [
+      {
+        "name": "parasitemod:hive/call",
+        "volume": 0.3,
+        "pitch": 0.5,
+        "stream": false
+      }
+    ]
+  },
+  "hive_mind_whisper": {
+    "subtitle": "subtitles.parasitemod.hive_mind",
+    "sounds": [
+      {
+        "name": "parasitemod:hive/whisper",
+        "volume": 0.25,
+        "pitch": 0.7,
+        "stream": false
+      }
+    ]
+  },
+  "tentacle_emerge": {
+    "subtitle": "subtitles.parasitemod.tentacle_emerge",
+    "sounds": [
+      {
+        "name": "parasitemod:tentacle/emerge",
+        "volume": 0.8,
+        "pitch": 0.9,
+        "stream": false
+      }
+    ]
+  },
+  "tentacle_writhe": {
+    "subtitle": "subtitles.parasitemod.tentacle_writhe",
+    "sounds": [
+      {
+        "name": "parasitemod:tentacle/writhe",
+        "volume": 0.3,
+        "pitch": 0.8,
+        "stream": true
+      }
+    ]
+  },
+  "tentacle_attack": {
+    "subtitle": "subtitles.parasitemod.tentacle_attack",
+    "sounds": [
+      {
+        "name": "parasitemod:tentacle/attack",
+        "volume": 0.9,
+        "pitch": 1.0,
+        "stream": false
+      }
+    ]
+  },
+  "chunk_corruption_start": {
+    "subtitle": "subtitles.parasitemod.chunk_corruption",
+    "sounds": [
+      {
+        "name": "parasitemod:biome/corruption_start",
+        "volume": 0.7,
+        "pitch": 0.7,
+        "stream": false
+      }
+    ]
+  },
+  "chunk_corruption_complete": {
+    "subtitle": "subtitles.parasitemod.chunk_corruption",
+    "sounds": [
+      {
+        "name": "parasitemod:biome/corruption_complete",
+        "volume": 0.6,
+        "pitch": 0.8,
+        "stream": false
+      }
+    ]
+  },
+  "wasteland_ambient": {
+    "subtitle": "subtitles.parasitemod.wasteland_ambient",
+    "sounds": [
+      {
+        "name": "parasitemod:biome/wasteland_ambient",
+        "volume": 0.2,
+        "pitch": 0.9,
+        "stream": true
+      }
+    ]
+  },
+  "block_infect": {
+    "subtitle": "subtitles.parasitemod.block_infect",
+    "sounds": [
+      {
+        "name": "parasitemod:infection/block_infect",
+        "volume": 0.4,
+        "pitch": 0.9,
+        "stream": false
+      }
+    ]
+  },
+  "spore_burst": {
+    "subtitle": "subtitles.parasitemod.spore_burst",
+    "sounds": [
+      {
+        "name": "parasitemod:infection/spore_burst",
+        "volume": 0.5,
+        "pitch": 1.0,
+        "stream": false
+      }
+    ]
+  },
+  "plant_death": {
+    "subtitle": "subtitles.parasitemod.plant_death",
+    "sounds": [
+      {
+        "name": "parasitemod:infection/plant_death",
+        "volume": 0.3,
+        "pitch": 0.8,
+        "stream": false
+      }
+    ]
+  },
+  "world_scream": {
+    "subtitle": "subtitles.parasitemod.world_scream",
+    "sounds": [
+      {
+        "name": "parasitemod:apocalypse/world_scream",
+        "volume": 1.0,
+        "pitch": 0.7,
+        "stream": false
+      }
+    ]
+  }
+}

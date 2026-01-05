@@ -1,0 +1,28 @@
+modLoader="javafml"
+loaderVersion="[51,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="parasitemod"
+version="1.0.0"
+displayName="Parasite Mod"
+description='''
+Et Minecraft mod med parasitiske fjender og et komplekst mutation-system.
+Parasitter inficerer verden, mobs og spilleren i et spreading infection system.
+'''
+authors="parasitemod"
+displayURL="https://github.com/parasitemod/parasitemod"
+
+[[dependencies.parasitemod]]
+modId="forge"
+mandatory=true
+versionRange="[51.0,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.parasitemod]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.21,1.22)"
+ordering="NONE"
+side="BOTH"

@@ -1,0 +1,38 @@
+{
+  "display": {
+    "icon": {
+      "item": "parasitemod:chitinous_chestplate"
+    },
+    "title": {
+      "translate": "advancements.parasitemod.chitinous_armor.title"
+    },
+    "description": {
+      "translate": "advancements.parasitemod.chitinous_armor.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "parent": "parasitemod:infested_armor",
+  "criteria": {
+    "chitinous_armor": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": ["parasitemod:chitinous_helmet"]
+          },
+          {
+            "items": ["parasitemod:chitinous_chestplate"]
+          },
+          {
+            "items": ["parasitemod:chitinous_leggings"]
+          },
+          {
+            "items": ["parasitemod:chitinous_boots"]
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "display": {
+    "icon": {
+      "item": "parasitemod:cure_serum"
+    },
+    "title": {
+      "translate": "advancements.parasitemod.cure_infected.title"
+    },
+    "description": {
+      "translate": "advancements.parasitemod.cure_infected.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "parent": "parasitemod:root",
+  "criteria": {
+    "used_cure": {
+      "trigger": "minecraft:player_interacted_with_entity",
+      "conditions": {
+        "item": {
+          "items": ["parasitemod:cure_serum"]
+        }
+      }
+    }
+  }
+}

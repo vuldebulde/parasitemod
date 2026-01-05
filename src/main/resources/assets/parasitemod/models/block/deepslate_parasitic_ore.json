@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "parasitemod:block/deepslate_parasitic_ore"
+  }
+}

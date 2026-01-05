@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir:*)",
+      "Bash(gradlew build:*)",
+      "Bash(.gradlew.bat build)",
+      "Bash(gradle wrapper:*)",
+      "Bash(wc:*)",
+      "Bash(powershell -Command \"$exclude = @(''.gradle'', ''build'', ''.idea'', ''run'', ''logs'', ''out'', ''bin''); Get-ChildItem -Path ''valdemar2'' -Recurse | Where-Object { $skip = $false; foreach($ex in $exclude) { if($_FullName -like \"\"*\\$ex\\*\"\") { $skip = $true; break } }; -not $skip } | Compress-Archive -DestinationPath ''parasitemod-transfer.zip'' -Force -CompressionLevel Optimal\")",
+      "Bash(powershell:*)"
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "display": {
+    "icon": {
+      "item": "parasitemod:parasitic_ingot"
+    },
+    "title": {
+      "translate": "advancements.parasitemod.root.title"
+    },
+    "description": {
+      "translate": "advancements.parasitemod.root.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false,
+    "background": "minecraft:textures/gui/advancements/backgrounds/stone.png"
+  },
+  "criteria": {
+    "get_parasitic_ingot": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": ["parasitemod:parasitic_ingot"]
+          }
+        ]
+      }
+    }
+  }
+}

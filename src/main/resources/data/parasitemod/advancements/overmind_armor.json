@@ -1,0 +1,41 @@
+{
+  "display": {
+    "icon": {
+      "item": "parasitemod:overmind_chestplate"
+    },
+    "title": {
+      "translate": "advancements.parasitemod.overmind_armor.title"
+    },
+    "description": {
+      "translate": "advancements.parasitemod.overmind_armor.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "parent": "parasitemod:chitinous_armor",
+  "criteria": {
+    "overmind_armor": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": ["parasitemod:overmind_helmet"]
+          },
+          {
+            "items": ["parasitemod:overmind_chestplate"]
+          },
+          {
+            "items": ["parasitemod:overmind_leggings"]
+          },
+          {
+            "items": ["parasitemod:overmind_boots"]
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "experience": 1000
+  }
+}

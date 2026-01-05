@@ -1,0 +1,38 @@
+{
+  "display": {
+    "icon": {
+      "item": "parasitemod:parasitic_chestplate"
+    },
+    "title": {
+      "translate": "advancements.parasitemod.full_parasitic_armor.title"
+    },
+    "description": {
+      "translate": "advancements.parasitemod.full_parasitic_armor.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "parent": "parasitemod:root",
+  "criteria": {
+    "parasitic_armor": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": ["parasitemod:parasitic_helmet"]
+          },
+          {
+            "items": ["parasitemod:parasitic_chestplate"]
+          },
+          {
+            "items": ["parasitemod:parasitic_leggings"]
+          },
+          {
+            "items": ["parasitemod:parasitic_boots"]
+          }
+        ]
+      }
+    }
+  }
+}

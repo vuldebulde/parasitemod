@@ -1,0 +1,38 @@
+{
+  "display": {
+    "icon": {
+      "item": "parasitemod:infested_chestplate"
+    },
+    "title": {
+      "translate": "advancements.parasitemod.infested_armor.title"
+    },
+    "description": {
+      "translate": "advancements.parasitemod.infested_armor.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "parent": "parasitemod:full_parasitic_armor",
+  "criteria": {
+    "infested_armor": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": ["parasitemod:infested_helmet"]
+          },
+          {
+            "items": ["parasitemod:infested_chestplate"]
+          },
+          {
+            "items": ["parasitemod:infested_leggings"]
+          },
+          {
+            "items": ["parasitemod:infested_boots"]
+          }
+        ]
+      }
+    }
+  }
+}
