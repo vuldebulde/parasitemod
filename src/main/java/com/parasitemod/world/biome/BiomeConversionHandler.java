@@ -75,7 +75,7 @@ public class BiomeConversionHandler extends SavedData {
     /**
      * Load from NBT
      */
-    public static BiomeConvectionHandler load(CompoundTag nbt) {
+    public static BiomeConversionHandler load(CompoundTag nbt) {
         BiomeConversionHandler handler = new BiomeConversionHandler();
 
         // Load converted chunks

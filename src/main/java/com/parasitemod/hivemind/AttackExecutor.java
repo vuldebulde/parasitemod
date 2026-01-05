@@ -1,7 +1,7 @@
 package com.parasitemod.hivemind;
 
 import com.parasitemod.hivemind.commands.*;
-import com.parasitemod.entity.ModEntities;
+import com.parasitemod.core.init.ModEntities;
 import com.parasitemod.infection.InfectionHelper;
 import com.parasitemod.infection.MutationTier;
 import net.minecraft.core.BlockPos;

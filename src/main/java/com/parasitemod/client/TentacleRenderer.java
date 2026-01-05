@@ -156,28 +156,28 @@ public class TentacleRenderer {
         vertexConsumer.addVertex(matrix, -startWidth, startY, curl)
             .setColor(r, g, b, a)
             .setUv(0, 0)
-            .setOverlay(0, 10)
+            .setOverlay(net.minecraft.client.renderer.texture.OverlayTexture.NO_OVERLAY)
             .setLight(packedLight)
             .setNormal(0, 1, 0);
 
         vertexConsumer.addVertex(matrix, startWidth, startY, curl)
             .setColor(r, g, b, a)
             .setUv(1, 0)
-            .setOverlay(0, 10)
+            .setOverlay(net.minecraft.client.renderer.texture.OverlayTexture.NO_OVERLAY)
             .setLight(packedLight)
             .setNormal(0, 1, 0);
 
         vertexConsumer.addVertex(matrix, endWidth, endY, curl)
             .setColor(r, g, b, a)
             .setUv(1, 1)
-            .setOverlay(0, 10)
+            .setOverlay(net.minecraft.client.renderer.texture.OverlayTexture.NO_OVERLAY)
             .setLight(packedLight)
             .setNormal(0, 1, 0);
 
         vertexConsumer.addVertex(matrix, -endWidth, endY, curl)
             .setColor(r, g, b, a)
             .setUv(0, 1)
-            .setOverlay(0, 10)
+            .setOverlay(net.minecraft.client.renderer.texture.OverlayTexture.NO_OVERLAY)
             .setLight(packedLight)
             .setNormal(0, 1, 0);
     }
