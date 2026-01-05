@@ -3,29 +3,24 @@ package com.parasitemod.item;
 import com.parasitemod.core.init.ModEntities;
 import com.parasitemod.core.init.ModItems;
 import com.parasitemod.entity.InfectedHumanoidEntity;
+import net.minecraft.core.BlockPos;
 import net.minecraft.server.level.ServerLevel;
+import net.minecraft.sounds.SoundEvents;
 import net.minecraft.world.effect.MobEffectInstance;
 import net.minecraft.world.effect.MobEffects;
 import net.minecraft.world.entity.Entity;
-import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.entity.LivingEntity;
-import net.minecraft.world.entity.MobSpawnType;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.ArmorItem;
-import net.minecraft.world.item.ArmorMaterial;
 import net.minecraft.world.item.ItemStack;
-import net.minecraft.world.item.crafting.Ingredient;
-import net.minecraft.sounds.SoundEvent;
-import net.minecraft.sounds.SoundEvents;
 import net.minecraft.world.level.Level;
-import net.minecraft.core.BlockPos;
 
 public class OvermindArmorItem extends ArmorItem {
     private static final int SUMMON_COOLDOWN = 600; // 30 seconds
     private static int summonTimer = 0;
 
     public OvermindArmorItem(Type type) {
-        super(OVERMIND_ARMOR_MATERIAL, type, new Properties().fireResistant());
+        super(ModArmorMaterials.OVERMIND, type, new Properties().fireResistant());
     }
 
     @Override
@@ -96,12 +91,14 @@ public class OvermindArmorItem extends ArmorItem {
                 minion.setTarget(player.getLastHurtByMob());
             }
 
-            // Make minion friendly to player (won't attack player)
+            // Make minion friendly to player
             minion.setPersistenceRequired();
 
             level.addFreshEntity(minion);
-            level.playSound(null, spawnPos, SoundEvents.WITHER_SPAWN,
-                net.minecraft.sounds.SoundSource.PLAYERS, 0.3F, 2.0F);
+
+            // Sound effect
+            level.playSound(null, player.blockPosition(), SoundEvents.EVOKER_CAST_SPELL,
+                net.minecraft.sounds.SoundSource.PLAYERS, 1.0F, 1.0F);
         }
     }
 
@@ -116,58 +113,4 @@ public class OvermindArmorItem extends ArmorItem {
                !leggings.isEmpty() && leggings.getItem() == ModItems.OVERMIND_LEGGINGS.get() &&
                !boots.isEmpty() && boots.getItem() == ModItems.OVERMIND_BOOTS.get();
     }
-
-    public static final ArmorMaterial OVERMIND_ARMOR_MATERIAL = new ArmorMaterial() {
-        @Override
-        public int getDurabilityForType(ArmorItem.Type type) {
-            return switch (type) {
-                case BOOTS -> 700;
-                case LEGGINGS -> 750;
-                case CHESTPLATE -> 800;
-                case HELMET -> 680;
-                default -> 0;
-            };
-        }
-
-        @Override
-        public int getDefenseForType(ArmorItem.Type type) {
-            return switch (type) {
-                case BOOTS -> 5;
-                case LEGGINGS -> 8;
-                case CHESTPLATE -> 10;
-                case HELMET -> 5;
-                default -> 0;
-            };
-        }
-
-        @Override
-        public int getEnchantmentValue() {
-            return 22;
-        }
-
-        @Override
-        public SoundEvent getEquipSound() {
-            return SoundEvents.ARMOR_EQUIP_NETHERITE;
-        }
-
-        @Override
-        public Ingredient getRepairIngredient() {
-            return Ingredient.of(ModItems.OVERMIND_CORE.get());
-        }
-
-        @Override
-        public String getName() {
-            return "overmind";
-        }
-
-        @Override
-        public float getToughness() {
-            return 6.0F;
-        }
-
-        @Override
-        public float getKnockbackResistance() {
-            return 0.3F;
-        }
-    };
 }

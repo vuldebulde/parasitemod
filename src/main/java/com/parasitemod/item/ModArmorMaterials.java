@@ -32,6 +32,48 @@ public class ModArmorMaterials {
         0.1F,
         () -> Ingredient.of(ModItems.PARASITIC_INGOT.get()));
 
+    public static final Holder<ArmorMaterial> INFESTED = register("infested",
+        Util.make(new EnumMap<>(ArmorItem.Type.class), map -> {
+            map.put(ArmorItem.Type.BOOTS, 3);
+            map.put(ArmorItem.Type.LEGGINGS, 6);
+            map.put(ArmorItem.Type.CHESTPLATE, 8);
+            map.put(ArmorItem.Type.HELMET, 3);
+            map.put(ArmorItem.Type.BODY, 11);
+        }),
+        18,
+        SoundEvents.ARMOR_EQUIP_NETHERITE,
+        3.5F,
+        0.15F,
+        () -> Ingredient.of(ModItems.PARASITIC_INGOT.get()));
+
+    public static final Holder<ArmorMaterial> CHITINOUS = register("chitinous",
+        Util.make(new EnumMap<>(ArmorItem.Type.class), map -> {
+            map.put(ArmorItem.Type.BOOTS, 4);
+            map.put(ArmorItem.Type.LEGGINGS, 7);
+            map.put(ArmorItem.Type.CHESTPLATE, 9);
+            map.put(ArmorItem.Type.HELMET, 4);
+            map.put(ArmorItem.Type.BODY, 12);
+        }),
+        20,
+        SoundEvents.ARMOR_EQUIP_NETHERITE,
+        4.0F,
+        0.2F,
+        () -> Ingredient.of(ModItems.PARASITIC_INGOT.get()));
+
+    public static final Holder<ArmorMaterial> OVERMIND = register("overmind",
+        Util.make(new EnumMap<>(ArmorItem.Type.class), map -> {
+            map.put(ArmorItem.Type.BOOTS, 5);
+            map.put(ArmorItem.Type.LEGGINGS, 8);
+            map.put(ArmorItem.Type.CHESTPLATE, 10);
+            map.put(ArmorItem.Type.HELMET, 5);
+            map.put(ArmorItem.Type.BODY, 13);
+        }),
+        25,
+        SoundEvents.ARMOR_EQUIP_NETHERITE,
+        5.0F,
+        0.3F,
+        () -> Ingredient.of(ModItems.PARASITIC_INGOT.get()));
+
     private static Holder<ArmorMaterial> register(String name, EnumMap<ArmorItem.Type, Integer> defense,
                                                    int enchantmentValue, Holder<SoundEvent> equipSound,
                                                    float toughness, float knockbackResistance,
